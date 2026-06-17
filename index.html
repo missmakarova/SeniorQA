@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Екатерина Макарова — Senior QA API/Fullstack CV</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --accent-soft: #eaf1ff;
+      --border: #e5e7eb;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .name {
+      font-size: 30px;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+    }
+
+    .contacts {
+      display: grid;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      margin: 12px 0 4px;
+      font-size: 19px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      margin: 10px 0 4px;
+      font-size: 17px;
+      line-height: 1.25;
+      font-weight: 700;
+      text-transform: none;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .role-title {
+      margin-top: 0;
+      font-size: 18px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .company {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .divider {
+      border-top: 1px solid var(--border);
+      margin: 10px 0;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .chip {
+      background: var(--accent-soft);
+      color: #1d4ed8;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .highlight {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .job {
+      padding: 8px 0 0;
+    }
+
+    .job:first-of-type {
+      padding-top: 0;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 760px) {
+      .two-col {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="page">
+
+    <section class="card">
+      <h1 class="name">Екатерина Сергеевна Макарова</h1>
+      <div class="contacts">
+        <div>📍 Москва, Россия</div>
+        <div>📧 miss.makarova@internet.ru</div>
+        <div>📱 +7 903 085-02-34 (Telegram / WhatsApp / MAX)</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎯 Senior QA API/Fullstack</h2>
+      <p>Senior QA API/Fullstack с 9+ лет опыта в тестировании backend-, API- и web-сервисов в микросервисной архитектуре. Имею практический опыт работы с Postman, Swagger, SQL(PostgreSQL), noSQL(Cassandra, Redis), Kafka, K8S.</p>
+      <p>Выстраиваю систему качества продукта end-to-end: от тестовой стратегии и ручного тестирования до автоматизации API, UI (Pyton, Go, JS/TS) и интеграции QA в CI/CD процессы.</p>
+      <p>Фокус: API-first тестовая пирамида, quality gates, risk-based testing, снижение Defect Leakage, ускорение RCA и стабильность релизов.</p>
+    </section>
+
+    <section class="card">
+      <h2>💼 Опыт работы</h2>
+
+      <article class="job">
+        <h3>Ведущий инженер по тестированию</h3>
+        <p class="company">Авито ТЕХ | 09.2025 – 05.2026</p>
+        <h4>Обязанности</h4>
+        <ul>
+          <li>Выстраивание системы контроля качества в рамках юнита (3 команды разработки) end to end</li>
+          <li>Оценка рисков, разработка стратегии тестирования на уровне нескольких команд</li>
+          <li>Владение качеством API backend-heavy продукта (Авито Мессенджер), в том числе hands on тестирование</li>
+          <li>Передача экспертизы тестирования сервиса разработке для повышения качества dev-test</li>
+          <li>Управление качеством релизов (web, мобильные приложения, API)</li>
+          <li>Наставничество 2 QA-инженеров соседних команд</li>
+          <li>Участие в автоматизации API-тестов (Pyton, Go)</li>
+        </ul>
+        <h4>Результаты</h4>
+        <ul>
+          <li>Внедрила анализ падений автотестов с использованием ИИ (Claude API): сократилось в 2 раза сократилось время разбора ошибок у QA юнита</li>
+          <li>Внедрила единый стандарт quality gates внутри юнита, что позволило снизить <span class="highlight">Change Failure Rate на 20%</span></li>
+          <li>Восстановила де-факто требования с помощью Claude API и переработала тестовую модель юнита с переходом к API-first тестовой пирамиде: <span class="highlight">Defect Leakage снижен на 25%.</span></li>
+        </ul>
+      </article>
+
+      <div class="divider"></div>
+
+      <article class="job">
+        <h3>Team Lead</h3>
+        <p class="company">Тинькофф Банк | 10.2024 – 09.2025</p>
+        <h4>Обязанности</h4>
+        <ul>
+          <li>Координация delivery продуктовых задач: планирование, приоритизация, контроль сроков, рисков и зависимостей</li>
+          <li>Организация взаимодействия кроссфункциональной командой (7 человек) на этапах проработки требований, реализации, тестирования и релиза</li>
+          <li>Выстраивание процессов качества внутри команды: критерии готовности задач, контроль дефектов, регрессионное тестирование, релизная готовность</li>
+          <li>Работа с баг-бэклогом: приоритизация дефектов, контроль исправлений, анализ причин возникновения и предотвращение повторных проблем</li>
+        </ul>
+        <h4>Результаты</h4>
+        <ul>
+          <li><span class="highlight">Снижен Cycle Time задач с 3-4d до ~ до 1.5d</span>, за счёт анализа узких мест, управления зависимостей и раннего выявления рисков.</li>
+          <li>Повышена стабильность throughput команды за счёт внедрения data-driven подхода к планированию (в тч унификации подхода к декомпозиции задач)</li>
+          <li><span class="highlight">Defect Leakage снижен на 15%</span> за счёт внедрения критериев готовности, контроля дефектов и усиления regression / API testing.</li>
+          <li>Количество возвратов задач на доработку снижено <span class="highlight">с 2-3 до 1</span>, за счёт внедрения практик shift-left testing и развитию навыков dev-test</li>
+        </ul>
+      </article>
+
+      <div class="divider"></div>
+
+      <article class="job">
+        <h3>Старший инженер по тестированию</h3>
+        <p class="company">Тинькофф Банк | 10.2021 – 09.2024</p>
+        <h4>Обязанности</h4>
+        <ul>
+          <li>QA ownership backend/API сервисов в микросервисной архитектуре (Kafka, K8S)</li>
+          <li>Проектирование и развитие тестовой стратегии для API / integration / UI уровней</li>
+          <li>Поддержка автоматизированных тестов для критичных пользовательских сценариев (TS)</li>
+          <li>Интеграция тестирования в CI/CD как quality gate (smoke + regression)</li>
+          <li>Управление стабильностью тестовых окружений для релизов и воспроизводимости дефектов</li>
+          <li>Работа с базами данных PostgreSQL, Cassandra, Redis на уровне сложных запросов</li>
+        </ul>
+        <h4>Результаты</h4>
+        <ul>
+          <li>Достигнуто <span class="highlight">83% покрытие</span> ключевых бизнес-сценариев автотестами</li>
+          <li><span class="highlight">−22% Defect Leakage</span> за счёт CI/CD-интегрированного тестирования</li>
+          <li><span class="highlight">−40% времени регрессионного прогона</span> (6h → 3.6h)</li>
+          <li>Участие в развитии QA инженерной культуры: ~30 интервью и формирование практик найма middle+ QA</li>
+        </ul>
+      </article>
+
+      <div class="divider"></div>
+
+      <article class="job">
+        <h3>Инженер по тестированию</h3>
+        <p class="company">Тинькофф Банк | 11.2017 – 09.2021</p>
+        <h4>Обязанности</h4>
+        <ul>
+          <li>Тестирование веб и API сервисов (REST API)</li>
+          <li>Автоматизация UI тестов (JS, Playwrite)</li>
+          <li>Разработка и поддержка тестовой документации (Jira, Confluence, TeamCity)</li>
+          <li>Работа с базами данных PostgreSQL, Сassandra, Redis на уровне сложных запросов</li>
+          <li>Работа с системами логирования Grafana, в тч сложные запросы для выборок</li>
+        </ul>
+        <h4>Результаты</h4>
+        <ul>
+          <li>Повысила стабильность регрессионных проверок за счёт автоматизации повторяемых UI-сценариев и интеграции автотестов в процесс релизного тестирования.</li>
+          <li>Ускорила локализацию дефектов за счёт анализа API-запросов, данных в PostgreSQL / Cassandra / Redis и логов в Grafana.</li>
+          <li>Усилила качество проверки интеграций между web, API и backend-сервисами за счёт комплексного тестирования на уровне UI, REST API, БД и логов.</li>
+          <li>Запустила с 0 UI-автоматизацию на JS/TS, переведя ключевые проверки интерфейса в автотесты и сохранив качество регрессионного тестирования.</li>
+        </ul>
+      </article>
+
+      <div class="divider"></div>
+
+      <article class="job">
+        <h3>Инженер по тестированию</h3>
+        <p class="company">Экстрим ПРО | 08.2016 – 10.2017</p>
+        <ul>
+          <li>Ручное тестирование веб и десктоп приложений</li>
+          <li>Тестирование API (Swagger, Postman)</li>
+          <li>Разработка и поддержка тестовой документации (Jira, Confluence, TestRail)</li>
+          <li>Работа с PostgreSQL уровне простых запросов</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>🛠 Навыки</h2>
+      <p>Python (Pytest, HTTPX), JavaScript (Playwright), Go, API Testing, Backend Testing, Microservices, PostgreSQL, SQL, Kafka, Swagger, Postman, CI/CD, Test Automation, Shift-left Testing, Risk-based Testing, Test Strategy, QA Metrics, Release Planning, Jira, Confluence, TestRail, Allure, Cassandra, Redis, K8S</p>
+    </section>
+
+    <section class="card">
+      <h2>🎓 Образование</h2>
+      <p>УрФУ им. Б.Н. Ельцина</p>
+      <p>Строительный институт | 2008 – 2015</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
